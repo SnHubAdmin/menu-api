@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "products_name_unique" ON "tenant_template"."products" USING btree (lower("name"));

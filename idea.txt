@@ -1,0 +1,2 @@
+Criar plugin para export barrel;
+Ler todos arquivos do assembly, se forem todos .ts então criar um export * from '' para todos items

@@ -1,0 +1,15 @@
+Adicionar -> tenant-template
+
+//Migration
+bun run db:generate:tenant 
+bun run db:generate:public 
+
+ //Database update
+bun run db:migrate:tenant
+bun run db:migrate:public
+
+
+Regras:
+Port: I...Repository
+Adapter: ...RepositoryPg (ou ...RepositoryKysely)
+Pasta do port: src/core/repositories/<module>/...
